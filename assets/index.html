@@ -1,0 +1,1931 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>玄武山佛祖签诗详解 · 图片整理与逐图解读</title>
+<style>
+:root{
+  --bg:#f5f1e8; --panel:#fffdf7; --ink:#2b2622; --sub:#6b6258; --line:#e2d9c6;
+  --accent:#8c3b2e; --accent-soft:#f3e2da; --good:#b23a2e; --mid:#a9791c; --low:#6d7a52; --bad:#5a4a63;
+  --shadow:0 6px 22px rgba(80,60,40,.10);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Songti SC","STSong","SimSun","Noto Serif CJK SC",serif;line-height:1.75}
+header{padding:34px 20px 26px;text-align:center;background:linear-gradient(180deg,#fffdf7,#f5f1e8);
+  border-bottom:1px solid var(--line)}
+header h1{margin:0 0 10px;font-size:30px;letter-spacing:2px;color:var(--accent)}
+header .sub{color:var(--sub);font-size:14px;max-width:760px;margin:0 auto}
+header .facts{margin-top:14px;display:flex;gap:18px;justify-content:center;flex-wrap:wrap;font-size:13px;color:var(--sub)}
+header .facts b{color:var(--ink)}
+.wrap{max-width:1240px;margin:0 auto;padding:22px 18px 60px;display:grid;grid-template-columns:240px 1fr;gap:22px}
+aside{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);overflow:auto;
+  background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;box-shadow:var(--shadow)}
+aside h3{margin:2px 0 10px;font-size:15px;color:var(--accent);letter-spacing:1px}
+.search{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:8px;font-size:13px;
+  background:#fff;font-family:inherit;margin-bottom:10px}
+.jump-grid{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+.jump-btn{display:flex;flex-direction:column;align-items:flex-start;gap:1px;padding:6px 8px;
+  border:1px solid var(--line);border-radius:7px;background:#fff;cursor:pointer;text-align:left;
+  font-family:inherit;transition:.15s}
+.jump-btn:hover{background:var(--accent-soft);border-color:var(--accent)}
+.jno{font-size:12px;font-weight:700}
+.jstory{font-size:11px;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:104px}
+main{min-width:0}
+.toolbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:14px;
+  background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 12px;box-shadow:var(--shadow)}
+.toolbar button{padding:6px 12px;border:1px solid var(--line);background:#fff;border-radius:20px;
+  cursor:pointer;font-family:inherit;font-size:13px;color:var(--sub)}
+.toolbar button.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+.toolbar .count{margin-left:auto;font-size:12px;color:var(--sub)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;margin-bottom:18px;
+  overflow:hidden;box-shadow:var(--shadow)}
+.card-head{display:flex;align-items:center;gap:12px;padding:10px 16px;border-bottom:1px solid var(--line);
+  background:linear-gradient(90deg,#fbf6ec,transparent)}
+.imgno{font-size:13px;font-weight:700;color:var(--accent);white-space:nowrap}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:12px;padding:2px 9px;border-radius:20px;background:#efe9dc;color:var(--sub);white-space:nowrap}
+.tag.story{background:#f0e6d8;color:#7a5a34}
+.tag.type{background:#e8ecdf;color:#5c6b45}
+.tag.level{color:#fff}
+.lv-good{background:var(--good)!important}.lv-mid{background:var(--mid)!important}
+.lv-low{background:var(--low)!important}.lv-bad{background:var(--bad)!important}
+.card-body{display:grid;grid-template-columns:230px 1fr;gap:16px;padding:16px}
+.thumb{margin:0;position:relative;border:1px solid var(--line);border-radius:8px;overflow:hidden;
+  background:#eee;cursor:zoom-in}
+.thumb img{width:100%;height:300px;object-fit:contain;display:block;background:#faf8f2}
+.thumb figcaption{position:absolute;bottom:0;left:0;right:0;text-align:center;font-size:11px;
+  color:#fff;background:rgba(0,0,0,.45);padding:3px 0;opacity:0;transition:.2s}
+.thumb:hover figcaption{opacity:1}
+.reading-title{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:1px;margin-bottom:6px}
+.reading p{margin:0;font-size:14.5px;color:#3a342e}
+.lightbox{position:fixed;inset:0;background:rgba(20,16,12,.92);display:none;align-items:center;
+  justify-content:center;z-index:99;padding:24px}
+.lightbox.show{display:flex}
+.lightbox img{max-width:94vw;max-height:92vh;object-fit:contain;border-radius:6px;box-shadow:0 10px 40px #000}
+.lightbox .close{position:absolute;top:16px;right:22px;color:#fff;font-size:34px;cursor:pointer;background:none;border:0}
+.note{background:#fbf3e6;border:1px dashed #d8b98a;border-radius:10px;padding:12px 16px;font-size:13px;color:#7a5a34;margin-bottom:18px}
+@media(max-width:860px){
+  .wrap{grid-template-columns:1fr}
+  aside{position:static;max-height:none}
+  .jump-grid{grid-template-columns:repeat(3,1fr)}
+  .card-body{grid-template-columns:1fr}
+  .thumb img{height:auto;max-height:420px}
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>玄武山佛祖签诗详解</h1>
+  <p class="sub">原题：《玄武山佛祖签诗详解，解签再也不用去翻册了》 · 来源：搜狐号「食在揭阳」（2016-02-08）<br>
+  本站为原文图片的本地整理与逐图解读，供文化资料留存与研读参考。</p>
+  <div class="facts"><span>图片 <b>103</b> 张</span><span>签诗 <b>51</b> 支</span>
+  <span>体积 <b>20 MB</b></span><span>离线可浏览</span></div>
+</header>
+<div class="wrap">
+  <aside>
+    <h3>签谱速查</h3>
+    <input id="search" class="search" placeholder="搜索签号 / 典故 / 吉凶">
+    <div class="jump-grid" id="jumpGrid"><button class="jump-btn lv-good" data-sign="第一签"><span class="jno">第一签</span><span class="jstory">宋太祖登基</span></button>
+<button class="jump-btn lv-mid" data-sign="第二签"><span class="jno">第二签</span><span class="jstory">薛仁贵困白虎关</span></button>
+<button class="jump-btn lv-good" data-sign="第三签"><span class="jno">第三签</span><span class="jstory">孟日红寻夫</span></button>
+<button class="jump-btn lv-mid" data-sign="第四签"><span class="jno">第四签</span><span class="jstory">黄巢出寨</span></button>
+<button class="jump-btn lv-good" data-sign="第五签"><span class="jno">第五签</span><span class="jstory">苏东坡游河</span></button>
+<button class="jump-btn lv-low" data-sign="第六签"><span class="jno">第六签</span><span class="jstory">王昭君和番</span></button>
+<button class="jump-btn lv-mid" data-sign="第七签"><span class="jno">第七签</span><span class="jstory">韩信得志</span></button>
+<button class="jump-btn lv-bad" data-sign="第八签"><span class="jno">第八签</span><span class="jstory">韩文公冻雪</span></button>
+<button class="jump-btn lv-mid" data-sign="第九签"><span class="jno">第九签</span><span class="jstory">四太子伐中原</span></button>
+<button class="jump-btn lv-low" data-sign="第十签"><span class="jno">第十签</span><span class="jstory">甘罗十二为丞相</span></button>
+<button class="jump-btn lv-good" data-sign="第十一签"><span class="jno">第十一签</span><span class="jstory">武吉卖柴</span></button>
+<button class="jump-btn lv-low" data-sign="第十二签"><span class="jno">第十二签</span><span class="jstory">襄王幢子</span></button>
+<button class="jump-btn lv-good" data-sign="第十三签"><span class="jno">第十三签</span><span class="jstory">吕蒙政两世姻缘</span></button>
+<button class="jump-btn lv-mid" data-sign="第十四签"><span class="jno">第十四签</span><span class="jstory">夏得海投文</span></button>
+<button class="jump-btn lv-good" data-sign="第十五签"><span class="jno">第十五签</span><span class="jstory">诸葛亮出身</span></button>
+<button class="jump-btn lv-bad" data-sign="第十六签"><span class="jno">第十六签</span><span class="jstory">关公带嫂秉烛待旦</span></button>
+<button class="jump-btn lv-mid" data-sign="第十七签"><span class="jno">第十七签</span><span class="jstory">王省就亲</span></button>
+<button class="jump-btn lv-low" data-sign="第十八签"><span class="jno">第十八签</span><span class="jstory">董卓收吕布</span></button>
+<button class="jump-btn lv-good" data-sign="第十九签"><span class="jno">第十九签</span><span class="jstory">苏秦六国封相</span></button>
+<button class="jump-btn lv-bad" data-sign="第二十签"><span class="jno">第二十签</span><span class="jstory">曹操下江南</span></button>
+<button class="jump-btn lv-good" data-sign="第二十一签"><span class="jno">第二十一签</span><span class="jstory">上帝收龟精</span></button>
+<button class="jump-btn lv-good" data-sign="第二十二签"><span class="jno">第二十二签</span><span class="jstory">岳飞枪挑小梁王</span></button>
+<button class="jump-btn lv-bad" data-sign="第二十三签"><span class="jno">第二十三签</span><span class="jstory">颜回短寿为圣</span></button>
+<button class="jump-btn lv-good" data-sign="第二十四签"><span class="jno">第二十四签</span><span class="jstory">唐明皇游月宫</span></button>
+<button class="jump-btn lv-mid" data-sign="第二十五签"><span class="jno">第二十五签</span><span class="jstory">郭巨埋儿赐黄金</span></button>
+<button class="jump-btn lv-good" data-sign="第二十六签"><span class="jno">第二十六签</span><span class="jstory">姜太公遇文王</span></button>
+<button class="jump-btn lv-low" data-sign="第二十七签"><span class="jno">第二十七签</span><span class="jstory">岳飞风波亭受害</span></button>
+<button class="jump-btn lv-good" data-sign="第二十八签"><span class="jno">第二十八签</span><span class="jstory">吴春女为王后</span></button>
+<button class="jump-btn lv-good" data-sign="第二十九签"><span class="jno">第二十九签</span><span class="jstory">郭子仪拜寿</span></button>
+<button class="jump-btn lv-mid" data-sign="第三十签"><span class="jno">第三十签</span><span class="jstory">王可休妻</span></button>
+<button class="jump-btn lv-low" data-sign="第三十一签"><span class="jno">第三十一签</span><span class="jstory">打北齐秦家比械</span></button>
+<button class="jump-btn lv-low" data-sign="第三十二签"><span class="jno">第三十二签</span><span class="jstory">袁术称帝</span></button>
+<button class="jump-btn lv-good" data-sign="第三十三签"><span class="jno">第三十三签</span><span class="jstory">赵子龙救阿斗</span></button>
+<button class="jump-btn lv-mid" data-sign="第三十四签"><span class="jno">第三十四签</span><span class="jstory">孙膑刖足被害</span></button>
+<button class="jump-btn lv-good" data-sign="第三十五签"><span class="jno">第三十五签</span><span class="jstory">刘皇叔过江招亲</span></button>
+<button class="jump-btn lv-good" data-sign="第三十六签"><span class="jno">第三十六签</span><span class="jstory">文王遇凤鸣</span></button>
+<button class="jump-btn lv-bad" data-sign="第三十七签"><span class="jno">第三十七签</span><span class="jstory">楚项羽困乌江自刎</span></button>
+<button class="jump-btn lv-good" data-sign="第三十八签"><span class="jno">第三十八签</span><span class="jstory">哪咤出身后为神</span></button>
+<button class="jump-btn lv-bad" data-sign="第三十九签"><span class="jno">第三十九签</span><span class="jstory">司马懿入葫芦谷</span></button>
+<button class="jump-btn lv-good" data-sign="第四十签"><span class="jno">第四十签</span><span class="jstory">夏国美进场</span></button>
+<button class="jump-btn lv-mid" data-sign="第四十一签"><span class="jno">第四十一签</span><span class="jstory">姜承祖遇害</span></button>
+<button class="jump-btn lv-good" data-sign="第四十二签"><span class="jno">第四十二签</span><span class="jstory">唐天子得国公</span></button>
+<button class="jump-btn lv-good" data-sign="第四十三签"><span class="jno">第四十三签</span><span class="jstory">仙姬送子有日出吉</span></button>
+<button class="jump-btn lv-mid" data-sign="第四十四签"><span class="jno">第四十四签</span><span class="jstory">孙策怒斩于吉</span></button>
+<button class="jump-btn lv-good" data-sign="第四十五签"><span class="jno">第四十五签</span><span class="jstory">罗成娶妻</span></button>
+<button class="jump-btn lv-bad" data-sign="第四十六签"><span class="jno">第四十六签</span><span class="jstory">刘邦斩白蛇</span></button>
+<button class="jump-btn lv-mid" data-sign="第四十七签"><span class="jno">第四十七签</span><span class="jstory">许宁祖平番</span></button>
+<button class="jump-btn lv-good" data-sign="第四十八签"><span class="jno">第四十八签</span><span class="jstory">黄野仁遇仙</span></button>
+<button class="jump-btn lv-bad" data-sign="第四十九签"><span class="jno">第四十九签</span><span class="jstory">孟姜女哭倒长城</span></button>
+<button class="jump-btn lv-mid" data-sign="第五十签"><span class="jno">第五十签</span><span class="jstory">唐僧取经</span></button>
+<button class="jump-btn lv-good" data-sign="第五十一签"><span class="jno">第五十一签</span><span class="jstory">全福签</span></button></div>
+  </aside>
+  <main>
+    <div class="toolbar">
+      <button class="ft active" data-filter="all">全部图片</button>
+      <button class="ft" data-filter="签文总解">签文总解</button>
+      <button class="ft" data-filter="分类占断">分类占断</button>
+      <span class="count" id="count"></span>
+    </div>
+    <div class="note">说明：每张图均附独立解读。图片为竖排繁体签诗扫描件，点击图片可放大阅读原图；文字解读概括该图所属签号、典故、吉凶与版面内容，便于快速理解。</div>
+    <div id="cards">
+    <article class="card" data-sign="" data-type="guide">
+      <div class="card-head">
+        <div class="imgno">图 001</div>
+        <div class="tags"><span class="tag type">流程讲解</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/001.gif" data-full="images/001.gif">
+          <img loading="eager" src="images/001.gif" alt="图 001 流程讲解">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【使用流程讲解】本页说明这套签诗资料的阅读方法：①先在左侧「签谱速查」按签号或典故、或用搜索框定位目标签；②每支持续 1–2 张图——「签文总解页」给出戏文简介、诗曰四句签文，以及圣意、解曰、家宅、自身、求财等分项断语，先读此页把握签意主旨；③再看「分类占断页」，它把签意展开到谋望、财求、疾病、婚姻、行人、田蚕等具体生活事项，逐项附「解曰」注解；④点击任意图片可放大阅读竖排繁体原文；⑤结合卡片上的吉凶等级（上上／大吉／中平／以下／下下）可快速判断签意倾向。需注意第 17 签原文仅收录占断页、缺总解页；图 001 与 103 为原文首尾的引导装饰图，非签文内容。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第一签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 002</div>
+        <div class="tags"><span class="tag">第一签</span><span class="tag story">宋太祖登基</span><span class="tag level lv-good">上上之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/002.jpeg" data-full="images/002.jpeg">
+          <img loading="eager" src="images/002.jpeg" alt="图 002 宋太祖登基">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第一签「宋太祖登基」（上上之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。宋太祖赵匡胤黄袍加身、开创宋朝基业，喻时机成熟、天时地利人和齐备，万事顺遂、大展宏图之象。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第一签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 003</div>
+        <div class="tags"><span class="tag">第一签</span><span class="tag story">宋太祖登基</span><span class="tag level lv-good">上上之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/003.jpeg" data-full="images/003.jpeg">
+          <img loading="eager" src="images/003.jpeg" alt="图 003 宋太祖登基">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第一签「宋太祖登基」（上上之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。宋太祖赵匡胤黄袍加身、开创宋朝基业，喻时机成熟、天时地利人和齐备，万事顺遂、大展宏图之象。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第二签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 004</div>
+        <div class="tags"><span class="tag">第二签</span><span class="tag story">薛仁贵困白虎关</span><span class="tag level lv-mid">平安之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/004.jpeg" data-full="images/004.jpeg">
+          <img loading="eager" src="images/004.jpeg" alt="图 004 薛仁贵困白虎关">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第二签「薛仁贵困白虎关」（平安之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。薛仁贵征西被困白虎关，虽陷险境却终能脱困，喻眼前有惊无险、逢凶化吉，宜守勿躁、静待转机。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第二签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 005</div>
+        <div class="tags"><span class="tag">第二签</span><span class="tag story">薛仁贵困白虎关</span><span class="tag level lv-mid">平安之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/005.jpeg" data-full="images/005.jpeg">
+          <img loading="eager" src="images/005.jpeg" alt="图 005 薛仁贵困白虎关">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第二签「薛仁贵困白虎关」（平安之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。薛仁贵征西被困白虎关，虽陷险境却终能脱困，喻眼前有惊无险、逢凶化吉，宜守勿躁、静待转机。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第三签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 006</div>
+        <div class="tags"><span class="tag">第三签</span><span class="tag story">孟日红寻夫</span><span class="tag level lv-good">大吉之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/006.jpeg" data-full="images/006.jpeg">
+          <img loading="eager" src="images/006.jpeg" alt="图 006 孟日红寻夫">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第三签「孟日红寻夫」（大吉之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。孟日红千里寻夫、历经磨难终得团圆，喻精诚所至、金石为开，凡谋望之事终能如愿，尤利亲情与合作。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第三签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 007</div>
+        <div class="tags"><span class="tag">第三签</span><span class="tag story">孟日红寻夫</span><span class="tag level lv-good">大吉之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/007.jpeg" data-full="images/007.jpeg">
+          <img loading="eager" src="images/007.jpeg" alt="图 007 孟日红寻夫">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第三签「孟日红寻夫」（大吉之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。孟日红千里寻夫、历经磨难终得团圆，喻精诚所至、金石为开，凡谋望之事终能如愿，尤利亲情与合作。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第四签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 008</div>
+        <div class="tags"><span class="tag">第四签</span><span class="tag story">黄巢出寨</span><span class="tag level lv-mid">中平之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/008.jpeg" data-full="images/008.jpeg">
+          <img loading="eager" src="images/008.jpeg" alt="图 008 黄巢出寨">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第四签「黄巢出寨」（中平之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。黄巢聚众起事、声势浩大，喻运势起伏、宜审时度势；谋事有进展但须防冒进，稳中求进方为上策。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第四签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 009</div>
+        <div class="tags"><span class="tag">第四签</span><span class="tag story">黄巢出寨</span><span class="tag level lv-mid">中平之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/009.jpeg" data-full="images/009.jpeg">
+          <img loading="eager" src="images/009.jpeg" alt="图 009 黄巢出寨">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第四签「黄巢出寨」（中平之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。黄巢聚众起事、声势浩大，喻运势起伏、宜审时度势；谋事有进展但须防冒进，稳中求进方为上策。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第五签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 010</div>
+        <div class="tags"><span class="tag">第五签</span><span class="tag story">苏东坡游河</span><span class="tag level lv-good">大吉之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/010.jpeg" data-full="images/010.jpeg">
+          <img loading="eager" src="images/010.jpeg" alt="图 010 苏东坡游河">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第五签「苏东坡游河」（大吉之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。苏东坡泛舟游河、诗酒唱和，喻心境开阔、诸事顺遂，宜把握良机、顺势而行，求财谋事皆有收获。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第五签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 011</div>
+        <div class="tags"><span class="tag">第五签</span><span class="tag story">苏东坡游河</span><span class="tag level lv-good">大吉之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/011.jpeg" data-full="images/011.jpeg">
+          <img loading="eager" src="images/011.jpeg" alt="图 011 苏东坡游河">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第五签「苏东坡游河」（大吉之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。苏东坡泛舟游河、诗酒唱和，喻心境开阔、诸事顺遂，宜把握良机、顺势而行，求财谋事皆有收获。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第六签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 012</div>
+        <div class="tags"><span class="tag">第六签</span><span class="tag story">王昭君和番</span><span class="tag level lv-low">以为下卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/012.jpeg" data-full="images/012.jpeg">
+          <img loading="eager" src="images/012.jpeg" alt="图 012 王昭君和番">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第六签「王昭君和番」（以为下卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。王昭君出塞和亲、身处异域，喻事有阻隔、身不由己，宜忍耐守分、随遇而安，不可强求。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第六签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 013</div>
+        <div class="tags"><span class="tag">第六签</span><span class="tag story">王昭君和番</span><span class="tag level lv-low">以为下卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/013.jpeg" data-full="images/013.jpeg">
+          <img loading="eager" src="images/013.jpeg" alt="图 013 王昭君和番">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第六签「王昭君和番」（以为下卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。王昭君出塞和亲、身处异域，喻事有阻隔、身不由己，宜忍耐守分、随遇而安，不可强求。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第七签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 014</div>
+        <div class="tags"><span class="tag">第七签</span><span class="tag story">韩信得志</span><span class="tag level lv-mid">中平之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/014.jpeg" data-full="images/014.jpeg">
+          <img loading="eager" src="images/014.jpeg" alt="图 014 韩信得志">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第七签「韩信得志」（中平之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。韩信得遇明主、拜将统兵，喻怀才得遇、渐入佳境，但须防功高震主，宜低调谨慎、稳守成果。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第七签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 015</div>
+        <div class="tags"><span class="tag">第七签</span><span class="tag story">韩信得志</span><span class="tag level lv-mid">中平之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/015.jpeg" data-full="images/015.jpeg">
+          <img loading="eager" src="images/015.jpeg" alt="图 015 韩信得志">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第七签「韩信得志」（中平之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。韩信得遇明主、拜将统兵，喻怀才得遇、渐入佳境，但须防功高震主，宜低调谨慎、稳守成果。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第八签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 016</div>
+        <div class="tags"><span class="tag">第八签</span><span class="tag story">韩文公冻雪</span><span class="tag level lv-bad">下下之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/016.jpeg" data-full="images/016.jpeg">
+          <img loading="eager" src="images/016.jpeg" alt="图 016 韩文公冻雪">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第八签「韩文公冻雪」（下下之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。韩愈（韩文公）贬谪潮州、蓝关雪阻，喻运势低沉、前路艰难，宜守静韬光、修身俟命，不可妄动。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第八签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 017</div>
+        <div class="tags"><span class="tag">第八签</span><span class="tag story">韩文公冻雪</span><span class="tag level lv-bad">下下之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/017.jpeg" data-full="images/017.jpeg">
+          <img loading="eager" src="images/017.jpeg" alt="图 017 韩文公冻雪">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第八签「韩文公冻雪」（下下之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。韩愈（韩文公）贬谪潮州、蓝关雪阻，喻运势低沉、前路艰难，宜守静韬光、修身俟命，不可妄动。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第九签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 018</div>
+        <div class="tags"><span class="tag">第九签</span><span class="tag story">四太子伐中原</span><span class="tag level lv-mid">中平之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/018.jpeg" data-full="images/018.jpeg">
+          <img loading="eager" src="images/018.jpeg" alt="图 018 四太子伐中原">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第九签「四太子伐中原」（中平之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。金兀术（四太子）率兵伐中原，喻局势动荡、竞争激烈，宜审势量力、伺机而动，胜负未定需谨慎。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第九签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 019</div>
+        <div class="tags"><span class="tag">第九签</span><span class="tag story">四太子伐中原</span><span class="tag level lv-mid">中平之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/019.jpeg" data-full="images/019.jpeg">
+          <img loading="eager" src="images/019.jpeg" alt="图 019 四太子伐中原">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第九签「四太子伐中原」（中平之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。金兀术（四太子）率兵伐中原，喻局势动荡、竞争激烈，宜审势量力、伺机而动，胜负未定需谨慎。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第十签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 020</div>
+        <div class="tags"><span class="tag">第十签</span><span class="tag story">甘罗十二为丞相</span><span class="tag level lv-low">以为下卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/020.jpeg" data-full="images/020.jpeg">
+          <img loading="eager" src="images/020.jpeg" alt="图 020 甘罗十二为丞相">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第十签「甘罗十二为丞相」（以为下卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。甘罗十二岁拜相、少年得志，喻才俊早发但根基未稳，宜戒骄戒躁、扎实积累，防盛极而衰。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第十签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 021</div>
+        <div class="tags"><span class="tag">第十签</span><span class="tag story">甘罗十二为丞相</span><span class="tag level lv-low">以为下卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/021.jpeg" data-full="images/021.jpeg">
+          <img loading="eager" src="images/021.jpeg" alt="图 021 甘罗十二为丞相">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第十签「甘罗十二为丞相」（以为下卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。甘罗十二岁拜相、少年得志，喻才俊早发但根基未稳，宜戒骄戒躁、扎实积累，防盛极而衰。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第十一签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 022</div>
+        <div class="tags"><span class="tag">第十一签</span><span class="tag story">武吉卖柴</span><span class="tag level lv-good">大吉之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/022.jpeg" data-full="images/022.jpeg">
+          <img loading="eager" src="images/022.jpeg" alt="图 022 武吉卖柴">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第十一签「武吉卖柴」（大吉之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。武吉卖柴遇姜子牙、因祸得福，喻平凡中藏机遇、贵人相助，宜真诚待人、把握眼前机缘。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第十一签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 023</div>
+        <div class="tags"><span class="tag">第十一签</span><span class="tag story">武吉卖柴</span><span class="tag level lv-good">大吉之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/023.jpeg" data-full="images/023.jpeg">
+          <img loading="eager" src="images/023.jpeg" alt="图 023 武吉卖柴">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第十一签「武吉卖柴」（大吉之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。武吉卖柴遇姜子牙、因祸得福，喻平凡中藏机遇、贵人相助，宜真诚待人、把握眼前机缘。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第十二签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 024</div>
+        <div class="tags"><span class="tag">第十二签</span><span class="tag story">襄王幢子</span><span class="tag level lv-low">以为下卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/024.jpeg" data-full="images/024.jpeg">
+          <img loading="eager" src="images/024.jpeg" alt="图 024 襄王幢子">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第十二签「襄王幢子」（以为下卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。襄王（楚襄王）故事，喻身陷困顿、志不得伸，宜隐忍待时、修德自持，不可轻举妄动。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第十二签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 025</div>
+        <div class="tags"><span class="tag">第十二签</span><span class="tag story">襄王幢子</span><span class="tag level lv-low">以为下卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/025.jpeg" data-full="images/025.jpeg">
+          <img loading="eager" src="images/025.jpeg" alt="图 025 襄王幢子">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第十二签「襄王幢子」（以为下卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。襄王（楚襄王）故事，喻身陷困顿、志不得伸，宜隐忍待时、修德自持，不可轻举妄动。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第十三签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 026</div>
+        <div class="tags"><span class="tag">第十三签</span><span class="tag story">吕蒙政两世姻缘</span><span class="tag level lv-good">大吉之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/026.jpeg" data-full="images/026.jpeg">
+          <img loading="eager" src="images/026.jpeg" alt="图 026 吕蒙政两世姻缘">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第十三签「吕蒙政两世姻缘」（大吉之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。吕蒙正两世姻缘、终成眷属，喻良缘天定、好事多磨终有成，凡婚恋合作皆吉。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第十三签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 027</div>
+        <div class="tags"><span class="tag">第十三签</span><span class="tag story">吕蒙政两世姻缘</span><span class="tag level lv-good">大吉之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/027.jpeg" data-full="images/027.jpeg">
+          <img loading="eager" src="images/027.jpeg" alt="图 027 吕蒙政两世姻缘">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第十三签「吕蒙政两世姻缘」（大吉之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。吕蒙正两世姻缘、终成眷属，喻良缘天定、好事多磨终有成，凡婚恋合作皆吉。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第十四签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 028</div>
+        <div class="tags"><span class="tag">第十四签</span><span class="tag story">夏得海投文</span><span class="tag level lv-mid">中平之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/028.jpeg" data-full="images/028.jpeg">
+          <img loading="eager" src="images/028.jpeg" alt="图 028 夏得海投文">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第十四签「夏得海投文」（中平之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。夏得海投文（传说入海投书），喻事有阻隔、音信难通，宜耐心等待、另寻途径，不可操之过急。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第十四签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 029</div>
+        <div class="tags"><span class="tag">第十四签</span><span class="tag story">夏得海投文</span><span class="tag level lv-mid">中平之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/029.jpeg" data-full="images/029.jpeg">
+          <img loading="eager" src="images/029.jpeg" alt="图 029 夏得海投文">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第十四签「夏得海投文」（中平之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。夏得海投文（传说入海投书），喻事有阻隔、音信难通，宜耐心等待、另寻途径，不可操之过急。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第十五签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 030</div>
+        <div class="tags"><span class="tag">第十五签</span><span class="tag story">诸葛亮出身</span><span class="tag level lv-good">大吉之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/030.jpeg" data-full="images/030.jpeg">
+          <img loading="eager" src="images/030.jpeg" alt="图 030 诸葛亮出身">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第十五签「诸葛亮出身」（大吉之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。诸葛亮躬耕南阳、三顾茅庐而出山，喻怀才遇主、大展抱负，凡谋事得贤助、诸事顺遂。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第十五签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 031</div>
+        <div class="tags"><span class="tag">第十五签</span><span class="tag story">诸葛亮出身</span><span class="tag level lv-good">大吉之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/031.jpeg" data-full="images/031.jpeg">
+          <img loading="eager" src="images/031.jpeg" alt="图 031 诸葛亮出身">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第十五签「诸葛亮出身」（大吉之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。诸葛亮躬耕南阳、三顾茅庐而出山，喻怀才遇主、大展抱负，凡谋事得贤助、诸事顺遂。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第十六签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 032</div>
+        <div class="tags"><span class="tag">第十六签</span><span class="tag story">关公带嫂秉烛待旦</span><span class="tag level lv-bad">下下之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/032.jpeg" data-full="images/032.jpeg">
+          <img loading="eager" src="images/032.jpeg" alt="图 032 关公带嫂秉烛待旦">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第十六签「关公带嫂秉烛待旦」（下下之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。关羽护嫂、秉烛达旦、坚守节义，喻处境尴尬、须守正不移，宜洁身自好、以不变应万变。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第十六签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 033</div>
+        <div class="tags"><span class="tag">第十六签</span><span class="tag story">关公带嫂秉烛待旦</span><span class="tag level lv-bad">下下之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/033.jpeg" data-full="images/033.jpeg">
+          <img loading="eager" src="images/033.jpeg" alt="图 033 关公带嫂秉烛待旦">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第十六签「关公带嫂秉烛待旦」（下下之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。关羽护嫂、秉烛达旦、坚守节义，喻处境尴尬、须守正不移，宜洁身自好、以不变应万变。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第十七签" data-type="单页(合并)">
+      <div class="card-head">
+        <div class="imgno">图 034</div>
+        <div class="tags"><span class="tag">第十七签</span><span class="tag story">王省就亲</span><span class="tag level lv-mid">中平之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/034.jpeg" data-full="images/034.jpeg">
+          <img loading="eager" src="images/034.jpeg" alt="图 034 王省就亲">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【第十七签「王省就亲」· 中平之卦】本页是第17签在原文中唯一的配图，为「分类占断页」——以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等事项并附「解曰」。原文未收录该签的签文总解页。王省就亲（前往完婚），喻事在推进、渐入正轨，宜循序渐进、顺其自然，婚姻谋望可成。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第十八签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 035</div>
+        <div class="tags"><span class="tag">第十八签</span><span class="tag story">董卓收吕布</span><span class="tag level lv-low">以为下卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/035.jpeg" data-full="images/035.jpeg">
+          <img loading="eager" src="images/035.jpeg" alt="图 035 董卓收吕布">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第十八签「董卓收吕布」（以为下卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。董卓收吕布为义子、后反被噬，喻所托非人、祸藏于内，宜明辨亲疏、防小人暗算，不可轻信。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第十八签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 036</div>
+        <div class="tags"><span class="tag">第十八签</span><span class="tag story">董卓收吕布</span><span class="tag level lv-low">以为下卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/036.jpeg" data-full="images/036.jpeg">
+          <img loading="eager" src="images/036.jpeg" alt="图 036 董卓收吕布">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第十八签「董卓收吕布」（以为下卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。董卓收吕布为义子、后反被噬，喻所托非人、祸藏于内，宜明辨亲疏、防小人暗算，不可轻信。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第十九签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 037</div>
+        <div class="tags"><span class="tag">第十九签</span><span class="tag story">苏秦六国封相</span><span class="tag level lv-good">上上这卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/037.jpeg" data-full="images/037.jpeg">
+          <img loading="eager" src="images/037.jpeg" alt="图 037 苏秦六国封相">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第十九签「苏秦六国封相」（上上这卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。苏秦合纵六国、身佩六国相印，喻大器晚成、功名显达，凡求名谋职大吉，志得意满之象。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第十九签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 038</div>
+        <div class="tags"><span class="tag">第十九签</span><span class="tag story">苏秦六国封相</span><span class="tag level lv-good">上上这卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/038.jpeg" data-full="images/038.jpeg">
+          <img loading="eager" src="images/038.jpeg" alt="图 038 苏秦六国封相">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第十九签「苏秦六国封相」（上上这卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。苏秦合纵六国、身佩六国相印，喻大器晚成、功名显达，凡求名谋职大吉，志得意满之象。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第二十签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 039</div>
+        <div class="tags"><span class="tag">第二十签</span><span class="tag story">曹操下江南</span><span class="tag level lv-bad">下下之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/039.jpeg" data-full="images/039.jpeg">
+          <img loading="eager" src="images/039.jpeg" alt="图 039 曹操下江南">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第二十签「曹操下江南」（下下之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。曹操率大军下江南、遭赤壁之败，喻势大却盲目冒进、招致挫败，宜收敛锋芒、慎战慎行。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第二十签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 040</div>
+        <div class="tags"><span class="tag">第二十签</span><span class="tag story">曹操下江南</span><span class="tag level lv-bad">下下之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/040.jpeg" data-full="images/040.jpeg">
+          <img loading="eager" src="images/040.jpeg" alt="图 040 曹操下江南">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第二十签「曹操下江南」（下下之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。曹操率大军下江南、遭赤壁之败，喻势大却盲目冒进、招致挫败，宜收敛锋芒、慎战慎行。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第二十一签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 041</div>
+        <div class="tags"><span class="tag">第二十一签</span><span class="tag story">上帝收龟精</span><span class="tag level lv-good">大吉之兆</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/041.jpeg" data-full="images/041.jpeg">
+          <img loading="eager" src="images/041.jpeg" alt="图 041 上帝收龟精">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第二十一签「上帝收龟精」（大吉之兆）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。天兵收伏龟精、扫除祸患，喻邪不胜正、困难终被化解，凡有阻碍皆可排除，诸事转吉。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第二十一签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 042</div>
+        <div class="tags"><span class="tag">第二十一签</span><span class="tag story">上帝收龟精</span><span class="tag level lv-good">大吉之兆</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/042.jpeg" data-full="images/042.jpeg">
+          <img loading="eager" src="images/042.jpeg" alt="图 042 上帝收龟精">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第二十一签「上帝收龟精」（大吉之兆）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。天兵收伏龟精、扫除祸患，喻邪不胜正、困难终被化解，凡有阻碍皆可排除，诸事转吉。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第二十二签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 043</div>
+        <div class="tags"><span class="tag">第二十二签</span><span class="tag story">岳飞枪挑小梁王</span><span class="tag level lv-good">大吉之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/043.jpeg" data-full="images/043.jpeg">
+          <img loading="eager" src="images/043.jpeg" alt="图 043 岳飞枪挑小梁王">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第二十二签「岳飞枪挑小梁王」（大吉之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。岳飞校场枪挑小梁王、一举成名，喻凭真才实学脱颖而出，凡竞技考试、求职谋事大吉。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第二十二签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 044</div>
+        <div class="tags"><span class="tag">第二十二签</span><span class="tag story">岳飞枪挑小梁王</span><span class="tag level lv-good">大吉之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/044.jpeg" data-full="images/044.jpeg">
+          <img loading="eager" src="images/044.jpeg" alt="图 044 岳飞枪挑小梁王">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第二十二签「岳飞枪挑小梁王」（大吉之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。岳飞校场枪挑小梁王、一举成名，喻凭真才实学脱颖而出，凡竞技考试、求职谋事大吉。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第二十三签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 045</div>
+        <div class="tags"><span class="tag">第二十三签</span><span class="tag story">颜回短寿为圣</span><span class="tag level lv-bad">下下之兆</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/045.jpeg" data-full="images/045.jpeg">
+          <img loading="eager" src="images/045.jpeg" alt="图 045 颜回短寿为圣">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第二十三签「颜回短寿为圣」（下下之兆）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。颜回德行卓著却英年早逝，喻福寿不齐、事与愿违，宜珍惜当下、修身积德，勿强求长远。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第二十三签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 046</div>
+        <div class="tags"><span class="tag">第二十三签</span><span class="tag story">颜回短寿为圣</span><span class="tag level lv-bad">下下之兆</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/046.jpeg" data-full="images/046.jpeg">
+          <img loading="eager" src="images/046.jpeg" alt="图 046 颜回短寿为圣">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第二十三签「颜回短寿为圣」（下下之兆）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。颜回德行卓著却英年早逝，喻福寿不齐、事与愿违，宜珍惜当下、修身积德，勿强求长远。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第二十四签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 047</div>
+        <div class="tags"><span class="tag">第二十四签</span><span class="tag story">唐明皇游月宫</span><span class="tag level lv-good">上上之兆</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/047.jpeg" data-full="images/047.jpeg">
+          <img loading="eager" src="images/047.jpeg" alt="图 047 唐明皇游月宫">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第二十四签「唐明皇游月宫」（上上之兆）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。唐明皇梦游月宫、得见仙乐，喻机缘殊胜、境遇超凡，凡求谋皆有神助、心想事成。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第二十四签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 048</div>
+        <div class="tags"><span class="tag">第二十四签</span><span class="tag story">唐明皇游月宫</span><span class="tag level lv-good">上上之兆</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/048.jpeg" data-full="images/048.jpeg">
+          <img loading="eager" src="images/048.jpeg" alt="图 048 唐明皇游月宫">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第二十四签「唐明皇游月宫」（上上之兆）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。唐明皇梦游月宫、得见仙乐，喻机缘殊胜、境遇超凡，凡求谋皆有神助、心想事成。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第二十五签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 049</div>
+        <div class="tags"><span class="tag">第二十五签</span><span class="tag story">郭巨埋儿赐黄金</span><span class="tag level lv-mid">中平之兆</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/049.jpeg" data-full="images/049.jpeg">
+          <img loading="eager" src="images/049.jpeg" alt="图 049 郭巨埋儿赐黄金">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第二十五签「郭巨埋儿赐黄金」（中平之兆）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。郭巨为奉母欲埋儿、掘地得黄金，喻至孝感天、因祸得福，凡行善积德终有回报。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第二十五签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 050</div>
+        <div class="tags"><span class="tag">第二十五签</span><span class="tag story">郭巨埋儿赐黄金</span><span class="tag level lv-mid">中平之兆</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/050.jpeg" data-full="images/050.jpeg">
+          <img loading="eager" src="images/050.jpeg" alt="图 050 郭巨埋儿赐黄金">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第二十五签「郭巨埋儿赐黄金」（中平之兆）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。郭巨为奉母欲埋儿、掘地得黄金，喻至孝感天、因祸得福，凡行善积德终有回报。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第二十六签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 051</div>
+        <div class="tags"><span class="tag">第二十六签</span><span class="tag story">姜太公遇文王</span><span class="tag level lv-good">大吉之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/051.jpeg" data-full="images/051.jpeg">
+          <img loading="eager" src="images/051.jpeg" alt="图 051 姜太公遇文王">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第二十六签「姜太公遇文王」（大吉之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。姜太公垂钓渭水、得遇周文王，喻怀才遇知音、晚年得志，凡求职谋事遇贵人，大吉。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第二十六签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 052</div>
+        <div class="tags"><span class="tag">第二十六签</span><span class="tag story">姜太公遇文王</span><span class="tag level lv-good">大吉之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/052.jpeg" data-full="images/052.jpeg">
+          <img loading="eager" src="images/052.jpeg" alt="图 052 姜太公遇文王">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第二十六签「姜太公遇文王」（大吉之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。姜太公垂钓渭水、得遇周文王，喻怀才遇知音、晚年得志，凡求职谋事遇贵人，大吉。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第二十七签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 053</div>
+        <div class="tags"><span class="tag">第二十七签</span><span class="tag story">岳飞风波亭受害</span><span class="tag level lv-low">以为下卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/053.jpeg" data-full="images/053.jpeg">
+          <img loading="eager" src="images/053.jpeg" alt="图 053 岳飞风波亭受害">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第二十七签「岳飞风波亭受害」（以为下卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。岳飞遇害于风波亭，喻忠而见谤、功业受阻，宜隐忍避祸、谨言慎行，静待沉冤得雪。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第二十七签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 054</div>
+        <div class="tags"><span class="tag">第二十七签</span><span class="tag story">岳飞风波亭受害</span><span class="tag level lv-low">以为下卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/054.jpeg" data-full="images/054.jpeg">
+          <img loading="eager" src="images/054.jpeg" alt="图 054 岳飞风波亭受害">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第二十七签「岳飞风波亭受害」（以为下卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。岳飞遇害于风波亭，喻忠而见谤、功业受阻，宜隐忍避祸、谨言慎行，静待沉冤得雪。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第二十八签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 055</div>
+        <div class="tags"><span class="tag">第二十八签</span><span class="tag story">吴春女为王后</span><span class="tag level lv-good">大吉之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/055.jpeg" data-full="images/055.jpeg">
+          <img loading="eager" src="images/055.jpeg" alt="图 055 吴春女为王后">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第二十八签「吴春女为王后」（大吉之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。吴春女入宫为后，喻身份跃升、际遇非凡，凡谋望之事有突破，婚恋尤吉。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第二十八签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 056</div>
+        <div class="tags"><span class="tag">第二十八签</span><span class="tag story">吴春女为王后</span><span class="tag level lv-good">大吉之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/056.jpeg" data-full="images/056.jpeg">
+          <img loading="eager" src="images/056.jpeg" alt="图 056 吴春女为王后">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第二十八签「吴春女为王后」（大吉之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。吴春女入宫为后，喻身份跃升、际遇非凡，凡谋望之事有突破，婚恋尤吉。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第二十九签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 057</div>
+        <div class="tags"><span class="tag">第二十九签</span><span class="tag story">郭子仪拜寿</span><span class="tag level lv-good">上上之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/057.jpeg" data-full="images/057.jpeg">
+          <img loading="eager" src="images/057.jpeg" alt="图 057 郭子仪拜寿">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第二十九签「郭子仪拜寿」（上上之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。郭子仪功高盖世、子孙满堂拜寿，喻福禄寿全、家宅兴旺，凡所求皆圆满，上上大吉。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第二十九签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 058</div>
+        <div class="tags"><span class="tag">第二十九签</span><span class="tag story">郭子仪拜寿</span><span class="tag level lv-good">上上之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/058.jpeg" data-full="images/058.jpeg">
+          <img loading="eager" src="images/058.jpeg" alt="图 058 郭子仪拜寿">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第二十九签「郭子仪拜寿」（上上之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。郭子仪功高盖世、子孙满堂拜寿，喻福禄寿全、家宅兴旺，凡所求皆圆满，上上大吉。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第三十签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 059</div>
+        <div class="tags"><span class="tag">第三十签</span><span class="tag story">王可休妻</span><span class="tag level lv-mid">中平之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/059.jpeg" data-full="images/059.jpeg">
+          <img loading="eager" src="images/059.jpeg" alt="图 059 王可休妻">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第三十签「王可休妻」（中平之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。王可休妻（家庭变故故事），喻关系生变、宜慎重处理，凡情感合作需多沟通，防生嫌隙。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第三十签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 060</div>
+        <div class="tags"><span class="tag">第三十签</span><span class="tag story">王可休妻</span><span class="tag level lv-mid">中平之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/060.jpeg" data-full="images/060.jpeg">
+          <img loading="eager" src="images/060.jpeg" alt="图 060 王可休妻">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第三十签「王可休妻」（中平之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。王可休妻（家庭变故故事），喻关系生变、宜慎重处理，凡情感合作需多沟通，防生嫌隙。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第三十一签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 061</div>
+        <div class="tags"><span class="tag">第三十一签</span><span class="tag story">打北齐秦家比械</span><span class="tag level lv-low">以为下卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/061.jpeg" data-full="images/061.jpeg">
+          <img loading="eager" src="images/061.jpeg" alt="图 061 打北齐秦家比械">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第三十一签「打北齐秦家比械」（以为下卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。秦家比武故事，喻竞争角力、胜负难料，宜量力而行、以智取胜，不可逞强。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第三十一签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 062</div>
+        <div class="tags"><span class="tag">第三十一签</span><span class="tag story">打北齐秦家比械</span><span class="tag level lv-low">以为下卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/062.jpeg" data-full="images/062.jpeg">
+          <img loading="eager" src="images/062.jpeg" alt="图 062 打北齐秦家比械">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第三十一签「打北齐秦家比械」（以为下卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。秦家比武故事，喻竞争角力、胜负难料，宜量力而行、以智取胜，不可逞强。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第三十二签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 063</div>
+        <div class="tags"><span class="tag">第三十二签</span><span class="tag story">袁术称帝</span><span class="tag level lv-low">以为下卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/063.jpeg" data-full="images/063.jpeg">
+          <img loading="eager" src="images/063.jpeg" alt="图 063 袁术称帝">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第三十二签「袁术称帝」（以为下卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。袁术称帝、众叛亲离而败，喻名分不正、根基虚浮，宜安分守己、不可贪大，防身败名裂。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第三十二签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 064</div>
+        <div class="tags"><span class="tag">第三十二签</span><span class="tag story">袁术称帝</span><span class="tag level lv-low">以为下卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/064.jpeg" data-full="images/064.jpeg">
+          <img loading="eager" src="images/064.jpeg" alt="图 064 袁术称帝">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第三十二签「袁术称帝」（以为下卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。袁术称帝、众叛亲离而败，喻名分不正、根基虚浮，宜安分守己、不可贪大，防身败名裂。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第三十三签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 065</div>
+        <div class="tags"><span class="tag">第三十三签</span><span class="tag story">赵子龙救阿斗</span><span class="tag level lv-good">上上之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/065.jpeg" data-full="images/065.jpeg">
+          <img loading="eager" src="images/065.jpeg" alt="图 065 赵子龙救阿斗">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第三十三签「赵子龙救阿斗」（上上之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。赵云单骑救主、于百万军中护阿斗，喻逢凶化吉、得强力庇护，凡危难之事皆可化解。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第三十三签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 066</div>
+        <div class="tags"><span class="tag">第三十三签</span><span class="tag story">赵子龙救阿斗</span><span class="tag level lv-good">上上之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/066.jpeg" data-full="images/066.jpeg">
+          <img loading="eager" src="images/066.jpeg" alt="图 066 赵子龙救阿斗">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第三十三签「赵子龙救阿斗」（上上之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。赵云单骑救主、于百万军中护阿斗，喻逢凶化吉、得强力庇护，凡危难之事皆可化解。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第三十四签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 067</div>
+        <div class="tags"><span class="tag">第三十四签</span><span class="tag story">孙膑刖足被害</span><span class="tag level lv-mid">中平之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/067.jpeg" data-full="images/067.jpeg">
+          <img loading="eager" src="images/067.jpeg" alt="图 067 孙膑刖足被害">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第三十四签「孙膑刖足被害」（中平之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。孙膑遭庞涓嫉妒、刖足受害终复仇，喻遭暗算却能隐忍图强，宜低调防守、以智谋破局。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第三十四签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 068</div>
+        <div class="tags"><span class="tag">第三十四签</span><span class="tag story">孙膑刖足被害</span><span class="tag level lv-mid">中平之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/068.jpeg" data-full="images/068.jpeg">
+          <img loading="eager" src="images/068.jpeg" alt="图 068 孙膑刖足被害">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第三十四签「孙膑刖足被害」（中平之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。孙膑遭庞涓嫉妒、刖足受害终复仇，喻遭暗算却能隐忍图强，宜低调防守、以智谋破局。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第三十五签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 069</div>
+        <div class="tags"><span class="tag">第三十五签</span><span class="tag story">刘皇叔过江招亲</span><span class="tag level lv-good">上上之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/069.jpeg" data-full="images/069.jpeg">
+          <img loading="eager" src="images/069.jpeg" alt="图 069 刘皇叔过江招亲">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第三十五签「刘皇叔过江招亲」（上上之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。刘备过江东招亲、化险为夷得美人，喻姻缘天助、谋事有成，凡婚恋合作大吉。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第三十五签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 070</div>
+        <div class="tags"><span class="tag">第三十五签</span><span class="tag story">刘皇叔过江招亲</span><span class="tag level lv-good">上上之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/070.jpeg" data-full="images/070.jpeg">
+          <img loading="eager" src="images/070.jpeg" alt="图 070 刘皇叔过江招亲">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第三十五签「刘皇叔过江招亲」（上上之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。刘备过江东招亲、化险为夷得美人，喻姻缘天助、谋事有成，凡婚恋合作大吉。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第三十六签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 071</div>
+        <div class="tags"><span class="tag">第三十六签</span><span class="tag story">文王遇凤鸣</span><span class="tag level lv-good">上上之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/071.jpeg" data-full="images/071.jpeg">
+          <img loading="eager" src="images/071.jpeg" alt="图 071 文王遇凤鸣">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第三十六签「文王遇凤鸣」（上上之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。周文王时凤鸣岐山、祥瑞现世，喻盛世将兴、福运绵长，凡谋事得天地之助，大吉。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第三十六签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 072</div>
+        <div class="tags"><span class="tag">第三十六签</span><span class="tag story">文王遇凤鸣</span><span class="tag level lv-good">上上之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/072.jpeg" data-full="images/072.jpeg">
+          <img loading="eager" src="images/072.jpeg" alt="图 072 文王遇凤鸣">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第三十六签「文王遇凤鸣」（上上之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。周文王时凤鸣岐山、祥瑞现世，喻盛世将兴、福运绵长，凡谋事得天地之助，大吉。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第三十七签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 073</div>
+        <div class="tags"><span class="tag">第三十七签</span><span class="tag story">楚项羽困乌江自刎</span><span class="tag level lv-bad">下下之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/073.jpeg" data-full="images/073.jpeg">
+          <img loading="eager" src="images/073.jpeg" alt="图 073 楚项羽困乌江自刎">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第三十七签「楚项羽困乌江自刎」（下下之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。项羽兵败垓下、乌江自刎，喻大势已去、回天乏术，宜知难而退、保存实力，不可硬拼。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第三十七签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 074</div>
+        <div class="tags"><span class="tag">第三十七签</span><span class="tag story">楚项羽困乌江自刎</span><span class="tag level lv-bad">下下之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/074.jpeg" data-full="images/074.jpeg">
+          <img loading="eager" src="images/074.jpeg" alt="图 074 楚项羽困乌江自刎">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第三十七签「楚项羽困乌江自刎」（下下之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。项羽兵败垓下、乌江自刎，喻大势已去、回天乏术，宜知难而退、保存实力，不可硬拼。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第三十八签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 075</div>
+        <div class="tags"><span class="tag">第三十八签</span><span class="tag story">哪咤出身后为神</span><span class="tag level lv-good">上上之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/075.jpeg" data-full="images/075.jpeg">
+          <img loading="eager" src="images/075.jpeg" alt="图 075 哪咤出身后为神">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第三十八签「哪咤出身后为神」（上上之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。哪吒降世、历经磨难终成正果，喻逢凶化吉、脱胎换骨，凡困境皆可突破，终成大器。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第三十八签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 076</div>
+        <div class="tags"><span class="tag">第三十八签</span><span class="tag story">哪咤出身后为神</span><span class="tag level lv-good">上上之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/076.jpeg" data-full="images/076.jpeg">
+          <img loading="eager" src="images/076.jpeg" alt="图 076 哪咤出身后为神">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第三十八签「哪咤出身后为神」（上上之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。哪吒降世、历经磨难终成正果，喻逢凶化吉、脱胎换骨，凡困境皆可突破，终成大器。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第三十九签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 077</div>
+        <div class="tags"><span class="tag">第三十九签</span><span class="tag story">司马懿入葫芦谷</span><span class="tag level lv-bad">下下之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/077.jpeg" data-full="images/077.jpeg">
+          <img loading="eager" src="images/077.jpeg" alt="图 077 司马懿入葫芦谷">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第三十九签「司马懿入葫芦谷」（下下之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。司马懿误入葫芦谷、几近覆灭，喻身陷绝境、危机四伏，宜谨慎避险、切勿贪功冒进。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第三十九签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 078</div>
+        <div class="tags"><span class="tag">第三十九签</span><span class="tag story">司马懿入葫芦谷</span><span class="tag level lv-bad">下下之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/078.jpeg" data-full="images/078.jpeg">
+          <img loading="eager" src="images/078.jpeg" alt="图 078 司马懿入葫芦谷">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第三十九签「司马懿入葫芦谷」（下下之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。司马懿误入葫芦谷、几近覆灭，喻身陷绝境、危机四伏，宜谨慎避险、切勿贪功冒进。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第四十签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 079</div>
+        <div class="tags"><span class="tag">第四十签</span><span class="tag story">夏国美进场</span><span class="tag level lv-good">上上之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/079.jpeg" data-full="images/079.jpeg">
+          <img loading="eager" src="images/079.jpeg" alt="图 079 夏国美进场">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第四十签「夏国美进场」（上上之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。夏国美进场（场闱故事），喻先声夺人、抢占先机，凡考试竞技、求职谋事大吉。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第四十签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 080</div>
+        <div class="tags"><span class="tag">第四十签</span><span class="tag story">夏国美进场</span><span class="tag level lv-good">上上之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/080.jpeg" data-full="images/080.jpeg">
+          <img loading="eager" src="images/080.jpeg" alt="图 080 夏国美进场">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第四十签「夏国美进场」（上上之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。夏国美进场（场闱故事），喻先声夺人、抢占先机，凡考试竞技、求职谋事大吉。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第四十一签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 081</div>
+        <div class="tags"><span class="tag">第四十一签</span><span class="tag story">姜承祖遇害</span><span class="tag level lv-mid">中平之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/081.jpeg" data-full="images/081.jpeg">
+          <img loading="eager" src="images/081.jpeg" alt="图 081 姜承祖遇害">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第四十一签「姜承祖遇害」（中平之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。姜承祖遇害（含冤故事），喻无妄之灾、宜防意外，凡事小心谨慎、辟邪避祸可化解。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第四十一签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 082</div>
+        <div class="tags"><span class="tag">第四十一签</span><span class="tag story">姜承祖遇害</span><span class="tag level lv-mid">中平之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/082.jpeg" data-full="images/082.jpeg">
+          <img loading="eager" src="images/082.jpeg" alt="图 082 姜承祖遇害">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第四十一签「姜承祖遇害」（中平之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。姜承祖遇害（含冤故事），喻无妄之灾、宜防意外，凡事小心谨慎、辟邪避祸可化解。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第四十二签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 083</div>
+        <div class="tags"><span class="tag">第四十二签</span><span class="tag story">唐天子得国公</span><span class="tag level lv-good">上上之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/083.jpeg" data-full="images/083.jpeg">
+          <img loading="eager" src="images/083.jpeg" alt="图 083 唐天子得国公">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第四十二签「唐天子得国公」（上上之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。唐天子得国公辅佐、江山稳固，喻得贤臣良助、基业永固，凡谋事得贵人扶持，大吉。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第四十二签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 084</div>
+        <div class="tags"><span class="tag">第四十二签</span><span class="tag story">唐天子得国公</span><span class="tag level lv-good">上上之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/084.jpeg" data-full="images/084.jpeg">
+          <img loading="eager" src="images/084.jpeg" alt="图 084 唐天子得国公">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第四十二签「唐天子得国公」（上上之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。唐天子得国公辅佐、江山稳固，喻得贤臣良助、基业永固，凡谋事得贵人扶持，大吉。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第四十三签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 085</div>
+        <div class="tags"><span class="tag">第四十三签</span><span class="tag story">仙姬送子有日出吉</span><span class="tag level lv-good">上上之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/085.jpeg" data-full="images/085.jpeg">
+          <img loading="eager" src="images/085.jpeg" alt="图 085 仙姬送子有日出吉">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第四十三签「仙姬送子有日出吉」（上上之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。仙姬送子、天赐良嗣，喻喜事临门、后继有人，凡求子婚育、家宅之事大吉。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第四十三签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 086</div>
+        <div class="tags"><span class="tag">第四十三签</span><span class="tag story">仙姬送子有日出吉</span><span class="tag level lv-good">上上之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/086.jpeg" data-full="images/086.jpeg">
+          <img loading="eager" src="images/086.jpeg" alt="图 086 仙姬送子有日出吉">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第四十三签「仙姬送子有日出吉」（上上之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。仙姬送子、天赐良嗣，喻喜事临门、后继有人，凡求子婚育、家宅之事大吉。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第四十四签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 087</div>
+        <div class="tags"><span class="tag">第四十四签</span><span class="tag story">孙策怒斩于吉</span><span class="tag level lv-mid">中平之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/087.jpeg" data-full="images/087.jpeg">
+          <img loading="eager" src="images/087.jpeg" alt="图 087 孙策怒斩于吉">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第四十四签「孙策怒斩于吉」（中平之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。孙策怒斩道士于吉、后遭祟而亡，喻一时冲动、后患无穷，宜三思而行、戒怒慎断。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第四十四签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 088</div>
+        <div class="tags"><span class="tag">第四十四签</span><span class="tag story">孙策怒斩于吉</span><span class="tag level lv-mid">中平之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/088.jpeg" data-full="images/088.jpeg">
+          <img loading="eager" src="images/088.jpeg" alt="图 088 孙策怒斩于吉">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第四十四签「孙策怒斩于吉」（中平之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。孙策怒斩道士于吉、后遭祟而亡，喻一时冲动、后患无穷，宜三思而行、戒怒慎断。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第四十五签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 089</div>
+        <div class="tags"><span class="tag">第四十五签</span><span class="tag story">罗成娶妻</span><span class="tag level lv-good">上上之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/089.jpeg" data-full="images/089.jpeg">
+          <img loading="eager" src="images/089.jpeg" alt="图 089 罗成娶妻">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第四十五签「罗成娶妻」（上上之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。罗成娶妻（隋唐英雄故事），喻喜结良缘、英雄得配，凡婚恋喜事、谋望皆吉。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第四十五签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 090</div>
+        <div class="tags"><span class="tag">第四十五签</span><span class="tag story">罗成娶妻</span><span class="tag level lv-good">上上之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/090.jpeg" data-full="images/090.jpeg">
+          <img loading="eager" src="images/090.jpeg" alt="图 090 罗成娶妻">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第四十五签「罗成娶妻」（上上之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。罗成娶妻（隋唐英雄故事），喻喜结良缘、英雄得配，凡婚恋喜事、谋望皆吉。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第四十六签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 091</div>
+        <div class="tags"><span class="tag">第四十六签</span><span class="tag story">刘邦斩白蛇</span><span class="tag level lv-bad">下下之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/091.jpeg" data-full="images/091.jpeg">
+          <img loading="eager" src="images/091.jpeg" alt="图 091 刘邦斩白蛇">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第四十六签「刘邦斩白蛇」（下下之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。刘邦斩白蛇起义、虽有帝王之志却历尽艰险，喻开局艰难、吉凶参半，宜蓄势待时。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第四十六签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 092</div>
+        <div class="tags"><span class="tag">第四十六签</span><span class="tag story">刘邦斩白蛇</span><span class="tag level lv-bad">下下之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/092.jpeg" data-full="images/092.jpeg">
+          <img loading="eager" src="images/092.jpeg" alt="图 092 刘邦斩白蛇">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第四十六签「刘邦斩白蛇」（下下之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。刘邦斩白蛇起义、虽有帝王之志却历尽艰险，喻开局艰难、吉凶参半，宜蓄势待时。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第四十七签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 093</div>
+        <div class="tags"><span class="tag">第四十七签</span><span class="tag story">许宁祖平番</span><span class="tag level lv-mid">中平之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/093.jpeg" data-full="images/093.jpeg">
+          <img loading="eager" src="images/093.jpeg" alt="图 093 许宁祖平番">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第四十七签「许宁祖平番」（中平之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。许宁祖平定番邦，喻虽有战功但过程波折，凡谋事需付出努力、稳扎稳打可成。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第四十七签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 094</div>
+        <div class="tags"><span class="tag">第四十七签</span><span class="tag story">许宁祖平番</span><span class="tag level lv-mid">中平之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/094.jpeg" data-full="images/094.jpeg">
+          <img loading="eager" src="images/094.jpeg" alt="图 094 许宁祖平番">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第四十七签「许宁祖平番」（中平之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。许宁祖平定番邦，喻虽有战功但过程波折，凡谋事需付出努力、稳扎稳打可成。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第四十八签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 095</div>
+        <div class="tags"><span class="tag">第四十八签</span><span class="tag story">黄野仁遇仙</span><span class="tag level lv-good">大吉之兆</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/095.jpeg" data-full="images/095.jpeg">
+          <img loading="eager" src="images/095.jpeg" alt="图 095 黄野仁遇仙">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第四十八签「黄野仁遇仙」（大吉之兆）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。黄野仁遇仙得道，喻机缘巧合、福运自天来，凡谋事有意外之喜，宜把握机缘。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第四十八签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 096</div>
+        <div class="tags"><span class="tag">第四十八签</span><span class="tag story">黄野仁遇仙</span><span class="tag level lv-good">大吉之兆</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/096.jpeg" data-full="images/096.jpeg">
+          <img loading="eager" src="images/096.jpeg" alt="图 096 黄野仁遇仙">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第四十八签「黄野仁遇仙」（大吉之兆）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。黄野仁遇仙得道，喻机缘巧合、福运自天来，凡谋事有意外之喜，宜把握机缘。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第四十九签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 097</div>
+        <div class="tags"><span class="tag">第四十九签</span><span class="tag story">孟姜女哭倒长城</span><span class="tag level lv-bad">下下之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/097.jpeg" data-full="images/097.jpeg">
+          <img loading="eager" src="images/097.jpeg" alt="图 097 孟姜女哭倒长城">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第四十九签「孟姜女哭倒长城」（下下之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。孟姜女哭夫、哭倒长城，喻悲伤过度、事有惨变，凡事宜节哀顺变、保重身心。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第四十九签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 098</div>
+        <div class="tags"><span class="tag">第四十九签</span><span class="tag story">孟姜女哭倒长城</span><span class="tag level lv-bad">下下之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/098.jpeg" data-full="images/098.jpeg">
+          <img loading="eager" src="images/098.jpeg" alt="图 098 孟姜女哭倒长城">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第四十九签「孟姜女哭倒长城」（下下之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。孟姜女哭夫、哭倒长城，喻悲伤过度、事有惨变，凡事宜节哀顺变、保重身心。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第五十签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 099</div>
+        <div class="tags"><span class="tag">第五十签</span><span class="tag story">唐僧取经</span><span class="tag level lv-mid">中平之卦</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/099.jpeg" data-full="images/099.jpeg">
+          <img loading="eager" src="images/099.jpeg" alt="图 099 唐僧取经">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第五十签「唐僧取经」（中平之卦）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。唐僧西天取经、历经九九八十一难终成正果，喻好事多磨、坚持到底可成，宜持之以恒。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第五十签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 100</div>
+        <div class="tags"><span class="tag">第五十签</span><span class="tag story">唐僧取经</span><span class="tag level lv-mid">中平之卦</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/100.jpeg" data-full="images/100.jpeg">
+          <img loading="eager" src="images/100.jpeg" alt="图 100 唐僧取经">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第五十签「唐僧取经」（中平之卦）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。唐僧西天取经、历经九九八十一难终成正果，喻好事多磨、坚持到底可成，宜持之以恒。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第五十一签" data-type="签文总解">
+      <div class="card-head">
+        <div class="imgno">图 101</div>
+        <div class="tags"><span class="tag">第五十一签</span><span class="tag story">全福签</span><span class="tag level lv-good">逢凶化吉之兆</span><span class="tag type">签文总解页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/101.jpeg" data-full="images/101.jpeg">
+          <img loading="eager" src="images/101.jpeg" alt="图 101 全福签">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【签文总解页】第五十一签「全福签」（逢凶化吉之兆）。右上角标注签号、典故与吉凶，正文含「戏文简介」讲述典故梗概，并列出「诗曰」四句签文，以及圣意、解曰、家宅、自身、生意、求财、辅弼、出外、伙合等分项断语。全福签为压轴吉签，诸事逢凶化吉、福禄寿喜俱全，凡所求无不顺遂，乃上上大吉之兆。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第五十一签" data-type="分类占断">
+      <div class="card-head">
+        <div class="imgno">图 102</div>
+        <div class="tags"><span class="tag">第五十一签</span><span class="tag story">全福签</span><span class="tag level lv-good">逢凶化吉之兆</span><span class="tag type">分类占断页</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/102.jpeg" data-full="images/102.jpeg">
+          <img loading="eager" src="images/102.jpeg" alt="图 102 全福签">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>【分类占断页】第五十一签「全福签」（逢凶化吉之兆）。以表格分列谋望、财求、功名、六畜、婚姻、行人、田蚕、移徙、灶君、六甲、占病、官讼、失物、祖山、青草、子息、阳基等生活事项，逐项给出吉凶断语并附「解曰」注解，是总解页签意在各生活场景中的展开。全福签为压轴吉签，诸事逢凶化吉、福禄寿喜俱全，凡所求无不顺遂，乃上上大吉之兆。</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sign="第五十一签" data-type="tail">
+      <div class="card-head">
+        <div class="imgno">图 103</div>
+        <div class="tags"><span class="tag">第五十一签</span><span class="tag type">结尾引导图</span></div>
+      </div>
+      <div class="card-body">
+        <figure class="thumb" data-src="images/103.gif" data-full="images/103.gif">
+          <img loading="eager" src="images/103.gif" alt="图 103 结尾引导图">
+          <figcaption>点击放大查看</figcaption>
+        </figure>
+        <div class="reading">
+          <div class="reading-title">图片解读</div>
+          <p>原文结尾引导图（GIF 动图），画面为漫画风格爆炸框，文字为「美女试吃团 火热报名中！点击阅读原文了解详情」，属文章收尾的推广装饰，不含签文内容。</p>
+        </div>
+      </div>
+    </article></div>
+  </main>
+</div>
+<div class="lightbox" id="lightbox"><button class="close" id="closeBtn">&times;</button><img id="lbimg" src="" alt="放大图"></div>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const count=document.getElementById('count');
+function upd(){const n=cards.filter(c=>c.style.display!=='none').length;count.textContent=`显示 ${n} / ${cards.length} 张`;}
+document.querySelectorAll('.ft').forEach(b=>b.onclick=()=>{{
+  document.querySelectorAll('.ft').forEach(x=>x.classList.remove('active'));b.classList.add('active');
+  const f=b.dataset.filter;
+  cards.forEach(c=>{{ if(f==='all'){{c.style.display='';}}
+    else {{const t=c.dataset.type;c.style.display=((t===f)||(t==='单页(合并)'&&f==='分类占断'))?'':'none';}} }});upd();
+}});
+document.getElementById('search').oninput=e=>{{
+  const q=e.target.value.trim();
+  cards.forEach(c=>c.style.display=c.textContent.includes(q)?'':'none');upd();
+}};
+document.querySelectorAll('.jump-btn').forEach(b=>b.onclick=()=>{{
+  const t=b.dataset.sign;
+  cards.forEach(c=>c.style.display=(!t||c.dataset.sign===t)?'':'none');upd();
+  document.getElementById('cards').scrollIntoView({{behavior:'smooth'}});
+}});
+const lb=document.getElementById('lightbox'),lbimg=document.getElementById('lbimg');
+document.querySelectorAll('.thumb').forEach(f=>f.onclick=()=>{{lbimg.src=f.dataset.full;lb.classList.add('show');}});
+document.getElementById('closeBtn').onclick=()=>lb.classList.remove('show');
+lb.onclick=e=>{{if(e.target===lb)lb.classList.remove('show');}};
+document.addEventListener('keydown',e=>{{if(e.key==='Escape')lb.classList.remove('show');}});
+upd();
+</script>
+</body>
+</html>
